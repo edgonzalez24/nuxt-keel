@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest'
-import { PrismaClient } from '@prisma/client'
+import type { PrismaClient } from '@prisma/client'
 import { clearDatabase, createTestContext } from './helpers'
 
 const { db } = createTestContext() as { db: PrismaClient }
