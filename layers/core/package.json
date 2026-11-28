@@ -7,6 +7,22 @@
     ".": "./nuxt.config.ts",
     "./module": "./module.ts"
   },
+  "files": [
+    "app",
+    "module.ts",
+    "nuxt.config.ts",
+    "prisma.config.ts",
+    "prisma/schema.prisma",
+    "schema.graphql",
+    "server/auth",
+    "server/errors",
+    "server/graphql",
+    "server/index.ts",
+    "server/security",
+    "server/services",
+    "server/storage",
+    "server/types"
+  ],
   "scripts": {
     "lint": "eslint .",
     "typecheck": "nuxt typecheck",

@@ -47,6 +47,9 @@ jobs:
       - name: Run check
         run: pnpm check
 
+      - name: Verify package contents (dry-run)
+        run: cd layers/core && npm pack --dry-run
+
   starter-build:
     name: Starter build + typecheck
     runs-on: ubuntu-latest
