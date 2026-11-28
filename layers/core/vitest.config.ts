@@ -5,5 +5,6 @@ export default defineConfig({
     include: ['**/*.test.ts'],
     exclude: ['node_modules', '.nuxt', '.output'],
     passWithNoTests: true,
+    setupFiles: ['./server/test/setup.ts'],
   },
 })
