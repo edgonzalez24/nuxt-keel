@@ -5,7 +5,8 @@
   "main": "./nuxt.config.ts",
   "exports": {
     ".": "./nuxt.config.ts",
-    "./server": "./server/index.ts"
+    "./server": "./server/index.ts",
+    "./test": "./server/test/helpers.ts"
   },
   "scripts": {
     "prepare": "prisma generate",
@@ -24,5 +25,9 @@
     "vitest": "latest",
     "vue": "latest",
     "vue-tsc": "^3.3.14"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "pg": "^8.23.1"
   }
 }
